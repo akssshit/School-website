@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ST. John's School - Gallery</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=DM+Serif+Display:ital@0;1&display=swap');
+
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=DM+Serif+Display:ital@0;1&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .head {
+            display: flex;
+            height: 15vh;
+            width: 100%;
+            justify-content: space-between;
+            background-color: #043c88;
+        }
+
+        ul {
+            display: flex;
+        }
+
+        li {
+            list-style: none;
+            margin: 50px 30px;
+        }
+
+        .nav {
+            text-decoration: none;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 30px;
+            color: white;
+            transition: all .5s ease;
+        }
+
+        .nav:hover {
+            border-bottom: 8px solid rgb(16, 162, 247);
+            background-color: rgba(255, 255, 255, 0.303);
+            padding: 10px 15px;
+        }
+
+        .name {
+            color: white;
+            font-family: "Playfair Display", serif;
+            font-size: 41px;
+            margin: 3px 20px;
+        }
+
+        .tagline {
+            color: white;
+            font-family: "Source Sans 3", sans-serif;
+            margin: 2px 20px;
+        }
+        #hero{
+            height: 150vh;
+            width: 100%;
+        }
+        .gallerytitle{
+            color: #004aad;
+            font-family: "cinzel", sans-serif;
+            font-size: 60px;
+            width: 100%;
+            text-align: center;
+            margin: 50px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 50px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+.grid img {
+            width: 80%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: 0.4s;
+        }
+
+        .grid img:hover {
+            transform: scale(1.08);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+          footer{
+            height: 10vh;
+            background-color: #043c88;
+            font-size: 30px;
+            width: 100%;
+            text-align: center;
+            color: white;
+        }
+       
+    </style>
+</head>
+
+<body>
+
+    <header class="head">
+        <div class="wraphead">
+            <h1 class="name">ST. John's School</h1>
+            <h3 class="tagline">Walk to the Light</h3>
+        </div>
+        <nav>
+            <ul>
+                <li><a class="nav" href="home.html">Home</a></li>
+                <li><a class="nav" href="about.html">About</a></li>
+                <li><a class="nav" href="admission.html">Admission</a></li>
+                <li><a class="nav" href="gallery.html">Gallery</a></li>
+                <li><a class="nav" href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+<section id="hero">
+<h1 class="gallerytitle">School Gallery</h1>
+
+    <div class="grid">
+        <img src="images/1.jpg" alt="Photo 1">
+        <img src="images/2.jpg" alt="Photo 2">
+        <img src="images/3.jpg" alt="Photo 3">
+        <img src="images/4.jpg" alt="Photo 4">
+        <img src="images/5.jpg" alt="Photo 5">
+        <img src="images/6.jpg" alt="Photo 6">
+        <img src="images/7.jpg" alt="Photo 7">
+        <img src="images/8.jpg" alt="Photo 8">
+        <img src="images/9.jpg" alt="Photo 9">
+    </div>
+</section>
+<footer>© 2026 St. John's School. All Rights Reserved. <br>Nurturing Young Minds | Building Future Leaders</footer>
+
+</body>
+
+</html>
